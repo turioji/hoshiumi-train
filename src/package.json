@@ -1,0 +1,6 @@
+{
+  "name": "hoshiumi-train",
+  "private": true,
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
